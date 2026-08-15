@@ -1,0 +1,7 @@
+{
+  "name": "قياس السعات والنظام الصوتي التفاعلي",
+  "description": "تطبيق تعليمي تفاعلي لقياس السعات (اللتر ونصفه وربعه) مزود بنظام نطق وصوتيات دقيق وسليم لغوياً",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
